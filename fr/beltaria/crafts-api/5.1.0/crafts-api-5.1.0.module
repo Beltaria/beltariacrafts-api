@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "fr.beltaria",
+    "module": "crafts-api",
+    "version": "5.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "crafts-api-5.1.0.jar",
+          "url": "crafts-api-5.1.0.jar",
+          "size": 2484,
+          "sha512": "1c1e2280094eafe2477ea8eea6211950e39588ec4a12749754a1429a2c3733c4a9fceb9cadeea8e09e9b69c80854f25a599c6f43243c1cd5d0b31a94f4e3b425",
+          "sha256": "ffde4f18575613ff17fabe5297869fd897b5beeb16e29d10d65fa27e590c53cb",
+          "sha1": "3bb007262fd9b0652c270895204d64a9c34489ce",
+          "md5": "c6db702e6af119add0e8f0c65d2cf0ce"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "crafts-api-5.1.0.jar",
+          "url": "crafts-api-5.1.0.jar",
+          "size": 2484,
+          "sha512": "1c1e2280094eafe2477ea8eea6211950e39588ec4a12749754a1429a2c3733c4a9fceb9cadeea8e09e9b69c80854f25a599c6f43243c1cd5d0b31a94f4e3b425",
+          "sha256": "ffde4f18575613ff17fabe5297869fd897b5beeb16e29d10d65fa27e590c53cb",
+          "sha1": "3bb007262fd9b0652c270895204d64a9c34489ce",
+          "md5": "c6db702e6af119add0e8f0c65d2cf0ce"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "crafts-api-5.1.0-sources.jar",
+          "url": "crafts-api-5.1.0-sources.jar",
+          "size": 2447,
+          "sha512": "d73f7fdb85b32104f95f83edff463e4dcff54ffff9dd464a4a4593e90e9b7ceaaeaa323794fb8df967220ac21b6ec2494a8f92ba8705ea53eb0b823c4bf23b22",
+          "sha256": "05ff967e22ff911bfcb5170acff78d1384f822d9d9cf622985c7b2e5a43c4b62",
+          "sha1": "b9a8e45f4ac17d1df8fd21f2d2b222aff86ada5b",
+          "md5": "0dcb2a6da96aae8b2cee1f9307cc65de"
+        }
+      ]
+    }
+  ]
+}
